@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Timeline of Indian Art</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Optional: Add some styling for the images in the modal */
+        #modal-image {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            display: block; /* Ensure it takes its own line */
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>The Grand Saga of Indian Art</h1>
+        <p>Scroll horizontally to explore different periods and click on an artifact to learn more.</p>
+    </header>
+
+    <div class="timeline-container">
+        <div class="timeline">
+
+            <section class="period">
+                <h2>Prehistoric & Indus Valley (c. 3300-1800 BCE)</h2>
+                <div class="artifacts">
+                    <div class="artifact"
+                         data-title="The Dancing Girl"
+                         data-date="c. 2500 BCE"
+                         data-medium="Bronze"
+                         data-location="National Museum, New Delhi"
+                         data-details="This 10.5 cm tall statuette is a masterpiece of the lost-wax casting technique, showing the advanced metallurgical art of the Indus Valley Civilization."
+                         data-image-url="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Dancing_Girl_of_Mohenjo-daro.jpg/330px-Dancing_Girl_of_Mohenjo-daro.jpg">
+                         <div class="artifact-dot"></div>
+                         <span>The Dancing Girl</span>
+                    </div>
+                    <div class="artifact"
+                         data-title="Pashupati Seal"
+                         data-date="c. 2350-2000 BCE"
+                         data-medium="Steatite"
+                         data-location="National Museum, New Delhi"
+                         data-details="Depicts a figure seated in a yogic posture surrounded by animals. Many scholars see it as a precursor to the Hindu god Shiva."
+                         data-image-url="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Pashupati_Seal_replica.jpg/330px-Pashupati_Seal_replica.jpg">
+                         <div class="artifact-dot"></div>
+                         <span>Pashupati Seal</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="period">
+                <h2>The Mauryan Empire (c. 322-185 BCE)</h2>
+                <div class="artifacts">
+                    <div class="artifact"
+                         data-title="Lion Capital of Ashoka"
+                         data-date="c. 250 BCE"
+                         data-medium="Polished Sandstone"
+                         data-location="Sarnath Museum, Uttar Pradesh"
+                         data-details="Featuring four Asiatic lions, this sculpture originally crowned an Ashokan pillar and is now the National Emblem of India."
+                         data-image-url="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Lion_Capital_of_Ashoka.jpg/440px-Lion_Capital_of_Ashoka.jpg">
+                        <div class="artifact-dot"></div>
+                        <span>Lion Capital</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="period">
+                <h2>Post-Mauryan & Kushan (c. 2nd BCE - 3rd CE)</h2>
+                <div class="artifacts">
+                    <div class="artifact"
+                         data-title="Standing Buddha of Gandhara"
+                         data-date="1st-2nd Century CE"
+                         data-medium="Grey Schist Stone"
+                         data-location="Various Museums"
+                         data-details="This style depicts the Buddha in a realistic, human form, heavily influenced by Hellenistic art."
+                         data-image-url="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Buddha_Gandhara.jpg/440px-Buddha_Gandhara.jpg">
+                        <div class="artifact-dot"></div>
+                        <span>Gandhara Buddha</span>
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="period">
+                <h2>The Gupta Empire (c. 4th-6th Century CE)</h2>
+                <div class="artifacts">
+                     <div class="artifact"
+                         data-title="Seated Buddha from Sarnath"
+                         data-date="5th Century CE"
+                         data-medium="Chunar Sandstone"
+                         data-location="Sarnath Museum, Uttar Pradesh"
+                         data-details="A masterpiece of Gupta art, this image of the Buddha delivering his first sermon became the model for subsequent representations across Asia."
+                         data-image-url="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Sarnath_Buddha_%28Gupta_period%29.jpg/440px-Sarnath_Buddha_%28Gupta_period%29.jpg">
+                        <div class="artifact-dot"></div>
+                        <span>Sarnath Buddha</span>
+                    </div>
+                     <div class="artifact"
+                         data-title="Padmapani Bodhisattva Mural"
+                         data-date="Late 5th Century CE"
+                         data-medium="Mural painting on cave wall"
+                         data-location="Cave 1, Ajanta Caves, Maharashtra"
+                         data-details="A stunning example of Gupta-era painting, depicting the compassionate bodhisattva Padmapani with incredible delicacy."
+                         data-image-url="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Padmapani_Bodhisattva_Mural%2C_Ajanta_Caves.jpg/440px-Padmapani_Bodhisattva_Mural%2C_Ajanta_Caves.jpg">
+                        <div class="artifact-dot"></div>
+                        <span>Padmapani Bodhisattva</span>
+                    </div>
+                </div>
+            </section>
+
+             <section class="period">
+                <h2>Medieval Period (c. 7th-13th Century CE)</h2>
+                <div class="artifacts">
+                    <div class="artifact"
+                         data-title="Chola Bronze Nataraja"
+                         data-date="c. 11th Century CE"
+                         data-medium="Bronze"
+                         data-location="Government Museum, Chennai"
+                         data-details="An iconic image of Hinduism, depicting Shiva dancing the cosmic dance of creation and destruction within a circle of fire."
+                         data-image-url="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Shiva_as_Nataraja%2C_Chola_period%2C_c._11th_century.jpg/440px-Shiva_as_Nataraja%2C_Chola_period%2C_c._11th_century.jpg">
+                        <div class="artifact-dot"></div>
+                        <span>Nataraja</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="period">
+                <h2>Sultanate & Mughal Era (c. 13th-18th Century CE)</h2>
+                 <div class="artifacts">
+                     <div class="artifact"
+                         data-title="Jahangir Holding a Portrait of the Madonna"
+                         data-date="c. 1620 CE"
+                         data-medium="Opaque watercolor and gold on paper"
+                         data-location="Musée Guimet, Paris"
+                         data-details="A perfect example of the refined naturalism and psychological depth of Mughal portraiture under Emperor Jahangir."
+                         data-image-url="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Jahangir_Holding_a_Portrait_of_the_Madonna.jpg/440px-Jahangir_Holding_a_Portrait_of_the_Madonna.jpg">
+                        <div class="artifact-dot"></div>
+                        <span>Jahangir Miniature</span>
+                    </div>
+                </div>
+            </section>
+
+             <section class="period">
+                <h2>Colonial & Modern Era (c. 18th-21st Century CE)</h2>
+                 <div class="artifacts">
+                     <div class="artifact"
+                         data-title="Shakuntala by Raja Ravi Varma"
+                         data-date="c. 1870 CE"
+                         data-medium="Oil on canvas"
+                         data-location="Sri Chitra Art Gallery, Thiruvananthapuram"
+                         data-details="Depicts a scene from Kalidasa's play. Varma's use of oil paints and realism was groundbreaking in India."
+                         data-image-url="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Shakuntala_by_Raja_Ravi_Varma.jpg/440px-Shakuntala_by_Raja_Ravi_Varma.jpg">
+                        <div class="artifact-dot"></div>
+                        <span>Shakuntala</span>
+                    </div>
+                     <div class="artifact"
+                         data-title="Bapu by Subodh Gupta"
+                         data-date="2008"
+                         data-medium="Stainless steel utensils"
+                         data-location="Varies (exhibited internationally)"
+                         data-details="A massive sculpture depicting three heads (Gandhi's 'three wise monkeys') made entirely of everyday Indian kitchenware."
+                         data-image-url="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Subodh_Gupta_-_Very_Hungry_God.jpg/440px-Subodh_Gupta_-_Very_Hungry_God.jpg">
+                        <div class="artifact-dot"></div>
+                        <span>Bapu (Subodh Gupta)</span>
+                    </div>
+                </div>
+            </section>
+            
+            </div>
+    </div>
+
+    <div id="artifactModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <img id="modal-image" src="" alt="Artifact Image"> <h2 id="modal-title">Artifact Title</h2>
+            <p><strong>Date:</strong> <span id="modal-date"></span></p>
+            <p><strong>Medium:</strong> <span id="modal-medium"></span></p>
+            <p><strong>Location:</strong> <span id="modal-location"></span></p>
+            <p id="modal-details"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
